@@ -1,0 +1,159 @@
+Aegis License v1.0
+
+Copyright (c) [YEAR] [COPYRIGHT HOLDER]
+
+
+PREAMBLE
+
+The Aegis License is a source-available software license intended to
+protect human-created software from unauthorized use in artificial
+intelligence systems, machine learning systems, large language models,
+and related automated technologies.
+
+All rights not expressly granted by this License are reserved.
+
+
+1. DEFINITIONS
+
+"Software" refers to the source code, binaries, assets, documentation,
+configuration, examples, derivatives, modifications, and associated
+materials distributed under this License.
+
+"AI System" refers to any artificial intelligence, machine learning,
+deep learning, neural network, probabilistic model, statistical learning
+system, generative system, autonomous agent, code synthesis engine,
+retrieval-augmented generation system, embedding system, inference
+engine, or automated decision-making system.
+
+"Use" includes copying, processing, analyzing, executing, modifying,
+transforming, indexing, storing, transmitting, embedding, training,
+fine-tuning, evaluating, or deriving information from the Software.
+
+
+2. PERMITTED USES
+
+Permission is granted, free of charge, to any person obtaining a copy
+of the Software to:
+
+- use the Software for personal or commercial software development;
+- copy and modify the Software;
+- distribute original or modified versions of the Software;
+- create derivative works;
+
+provided that all copies include:
+
+(a) this License;
+(b) the original copyright notice; and
+(c) a clear notice of any modifications made.
+
+
+3. AI / LLM RESTRICTIONS
+
+The Software may NOT be used, directly or indirectly, in connection
+with any AI System.
+
+Prohibited activities include, but are not limited to:
+
+(a) training or pre-training models;
+
+(b) fine-tuning models;
+
+(c) reinforcement learning or RLHF;
+
+(d) supervised or unsupervised learning;
+
+(e) dataset construction or augmentation;
+
+(f) embedding generation;
+
+(g) vectorization or indexing;
+
+(h) retrieval-augmented generation (RAG);
+
+(i) parsing, tokenization, or machine ingestion;
+
+(j) benchmarking or evaluation of AI Systems;
+
+(k) synthetic data generation;
+
+(l) automated code completion;
+
+(m) AI-assisted code generation;
+
+(n) autonomous software agents;
+
+(o) model distillation;
+
+(p) prompt engineering datasets;
+
+(q) inference-time retrieval systems;
+
+(r) machine-generated derivative systems;
+
+(s) automated analysis performed by machine learning systems;
+
+(t) any use intended to improve, support, develop, test,
+or operate AI Systems.
+
+
+4. NO AUTOMATED INGESTION
+
+The Software may not be scraped, crawled, mirrored, harvested,
+downloaded, indexed, cached, archived, embedded, stored, or processed
+by any automated system for AI-related purposes.
+
+This prohibition applies regardless of whether the processing is:
+
+- temporary or permanent;
+- commercial or non-commercial;
+- partial or complete;
+- human-assisted or fully automated.
+
+
+5. NO AI-DERIVED ARTIFACTS
+
+No embeddings, weights, latent representations, vector databases,
+synthetic outputs, generated code, probabilistic mappings, derivative
+datasets, or machine-generated artifacts derived from the Software may
+be created, distributed, sold, sublicensed, or used.
+
+
+6. NO THIRD-PARTY AI TRANSFER
+
+The Software may not be transferred, sublicensed, exposed, provided,
+or redistributed to any third party for AI-related purposes.
+
+
+7. TERMINATION
+
+Any violation of this License immediately and automatically terminates
+all rights granted under this License.
+
+Upon termination, the violating party must immediately cease all use of
+the Software and destroy all copies and derived materials in their
+possession or control.
+
+
+8. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NONINFRINGEMENT.
+
+
+9. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+10. RESERVATION OF RIGHTS
+
+All rights not expressly granted under this License are reserved by the
+copyright holder.
+
+
+Short Identifier: Aegis-1.0
